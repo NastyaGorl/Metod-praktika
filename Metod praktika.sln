@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Metod praktika", "Metod praktika\Metod praktika.csproj", "{E99D2897-E1D0-420C-9ABB-37A38D5C163B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pr 1", "pr 1\pr 1.csproj", "{46E3E3A3-4DFE-4AAF-8C46-C069BF8D94FB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "pr 2", "pr 2\pr 2.csproj", "{E5E20EE9-D718-4645-AF68-70D3E3BF7223}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E99D2897-E1D0-420C-9ABB-37A38D5C163B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E99D2897-E1D0-420C-9ABB-37A38D5C163B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E99D2897-E1D0-420C-9ABB-37A38D5C163B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E99D2897-E1D0-420C-9ABB-37A38D5C163B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{46E3E3A3-4DFE-4AAF-8C46-C069BF8D94FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46E3E3A3-4DFE-4AAF-8C46-C069BF8D94FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46E3E3A3-4DFE-4AAF-8C46-C069BF8D94FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46E3E3A3-4DFE-4AAF-8C46-C069BF8D94FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5E20EE9-D718-4645-AF68-70D3E3BF7223}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5E20EE9-D718-4645-AF68-70D3E3BF7223}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5E20EE9-D718-4645-AF68-70D3E3BF7223}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5E20EE9-D718-4645-AF68-70D3E3BF7223}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CFAD8B2D-FE63-4944-901A-E4751E6208CC}
+	EndGlobalSection
+EndGlobal
